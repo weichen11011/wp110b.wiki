@@ -25,7 +25,7 @@ hsla(hue, saturation, lightness, alpha)
 
      (色調, 飽和, 亮度, alpha)
 
-==  Head
+== Head
 
 ===<title>
 
@@ -81,8 +81,6 @@ https://user-images.githubusercontent.com/99935264/173247987-ec2a5b60-b87a-4c68-
 
 https://user-images.githubusercontent.com/99935264/173248002-ede930db-0234-4fc8-9f66-a1e1c8a48af1.png
 
-===  堆疊原理
-https://user-images.githubusercontent.com/99935264/173248033-dfa400f8-e031-48fe-a900-4365902c48a4.png
 
 
 
