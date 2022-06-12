@@ -1,0 +1,54 @@
+=From https://www.youtube.com/watch?v=Ml78vnNTBLw&t=3352s
+
+== Padding & Margin
+
+https://user-images.githubusercontent.com/99935264/173248865-28008898-7f29-4c49-b195-67a169b1921c.png
+
+
+== Float & Display
+
+https://user-images.githubusercontent.com/99935264/173249145-6f376c0e-9c9d-43d9-9aa7-07660119f250.png
+
+
+== Opacity & border-radius
+
+https://user-images.githubusercontent.com/99935264/173249169-6944753b-f636-46dd-835d-ac3dd3271e6a.png
+
+
+== Flex
+
+
+https://user-images.githubusercontent.com/99935264/173249207-b0ccf3fc-33c5-443c-8205-de74a136bdc2.png
+
+
+== Flex-direction
+
+
+https://user-images.githubusercontent.com/99935264/173249254-f03395b0-2976-4335-a045-749a91284698.png
+
+https://user-images.githubusercontent.com/99935264/173249246-5eb2ffc1-9ee3-454f-9347-3017a5d961de.png
+
+
+
+==Justify-content:center 將元素放在主軸的中間 
+
+
+
+Flex-start(end) 將元素放在主軸的最前或最後 
+
+Align-items:center; 做次軸的置中
+
+https://user-images.githubusercontent.com/99935264/173249397-64855502-f1e8-4cbc-8077-55fc7905ba5f.png
+
+https://user-images.githubusercontent.com/99935264/173249400-0361ea90-2b28-4297-b0b9-6112a5235606.png
+
+
+
+== Animation
+
+
+https://user-images.githubusercontent.com/99935264/173249448-1bd2e3d2-bf93-4ebb-a4ee-c1352fb671e1.png
+
+
+https://user-images.githubusercontent.com/99935264/173249463-317cdffb-5199-457b-828d-967ec94b9590.png
+
