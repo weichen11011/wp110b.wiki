@@ -6,32 +6,32 @@
 
 ## HTML
 #連結&圖片
-<a href=”屬性”>文字</a>  (連結)
-<img src=”位置” width=”數字” heigh=”數字”/> (圖片)
+//<a href=”屬性”>文字</a>  (連結)
+//<img src=”位置” width=”數字” heigh=”數字”/> (圖片)
 
 #影片&嵌入影片
 <video src=”影片位置” controls(播放)>當影片無法載入時會出現的文字</video>
 
 #列表&表格
-<ul>(點)  <ol>(數字) <ol type=””> 可更改排序行事
-    <li>列表內容</li>
-</ul>
+//<ul>(點)  <ol>(數字) <ol type=””> 可更改排序行事
+    //<li>列表內容</li>
+//</ul>
 
-<table width=””>(表格)
-      <tr>
-         <td>內容</td>
-      </tr>
-</table>
+//<table width=””>(表格)
+      //<tr>
+         //<td>內容</td>
+     // </tr>
+//</table>
 
 #Html 容器 div&container
 中間可以塞很多元素
-<div>內容</div>
+//<div>內容</div>
 
 #Meta
-<meta name=”description” content=”內容”/> (網站的描述)
-<meta charset=”UTF-8”/> (中文)
-<meta name=”author” content=”人名”/> (作者介紹)
-<meta name=”keywords” content=”關鍵字”/>
-<meta name=”viewport” content=”width=device-width, initial-scale 1.0”/> (根據裝置來縮放介面) 
+//<meta name=”description” content=”內容”/> (網站的描述)
+//<meta charset=”UTF-8”/> (中文)
+//<meta name=”author” content=”人名”/> (作者介紹)
+//<meta name=”keywords” content=”關鍵字”/>
+//<meta name=”viewport” content=”width=device-width, initial-scale 1.0”/> (根據裝置來縮放介面) 
 
 
