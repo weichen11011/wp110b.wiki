@@ -1,0 +1,70 @@
+# CSS
+
+## style
+
+<style = “color:顏色 ; font -size :20 px ; font -family :字形 ; background-color : 顏色 ; />
+
+<style = border: 大小 形式 顏色 1px solid black; width:200 px;heigh:200 px/>
+
+內層屬性與外層屬性重疊時，內層屬性會覆蓋掉外層
+
+## Padding & margin
+
+Padding 管理內部空間
+
+Margin 管理外部空間
+
+Padding: 20px 40px 50px 60px (順時針由上開始)
+
+Padding 也可以指定哪個方向要變
+
+Ex:Padding-top 20px
+
+Margin 也使用類似用法
+
+## Float & display
+
+HTML裡存在3D空間，假設今天有圖片，文字和<p>。
+
+圖片在第1層，<p>緊黏在圖片後面(也是第一層)，而文字是在第二層。
+
+Float 就是把指定的項目飄浮起來，原本在第一層的就會向前移動。
+
+<p> 和 <span> 的差異
+
+<p>的表示方式為 block
+
+Block不管文字多大都是占用一格
+
+<span>的表示方式為 inline
+
+Display 可以改變表示方式
+
+<p style =”display :inline; ”>
+
+## Opacity & border-radius
+
+Opacity 設定透明度 ，從0~1，0是最透明 
+
+Border-radius 讓外框變得更圓弧
+
+## 引入CSS檔案
+
+<link rel=”” href=”連結的檔案”>(寫在head 裡面)
+
+<rel>= relationship 代表關係
+
+##  Class & Id
+
+Class 是為標籤做分類
+
+Id是給標籤唯一的識別號碼
+
+
+
+
+
+
+
+
+
