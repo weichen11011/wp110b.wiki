@@ -1,6 +1,7 @@
-= From W3School
+= https://www.w3schools.com/html/default.asp
 
 == 字串表達練習
+
 https://user-images.githubusercontent.com/99935264/173247220-9a556afa-7330-4a92-80ae-e665560aa67e.png== = 
 
 == abbr(縮寫)
