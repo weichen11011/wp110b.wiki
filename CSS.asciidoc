@@ -1,5 +1,7 @@
 # CSS
 
+https://www.youtube.com/watch?v=Ml78vnNTBLw&t=3353s
+
 ## style
 
 <style = “color:顏色 ; font -size :20 px ; font -family :字形 ; background-color : 顏色 ; />
@@ -59,6 +61,7 @@ Border-radius 讓外框變得更圓弧
 Class 是為標籤做分類
 
 Id是給標籤唯一的識別號碼
+
 
 
 
