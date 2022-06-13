@@ -4,9 +4,9 @@ https://www.youtube.com/watch?v=Ml78vnNTBLw&t=3353s
 
 ## style
 
-<style = “color:顏色 ; font -size :20 px ; font -family :字形 ; background-color : 顏色 ; />
+ <style = “color:顏色 ; font -size :20 px ; font -family :字形 ; background-color : 顏色 ; />
 
-<style = border: 大小 形式 顏色 1px solid black; width:200 px;heigh:200 px/>
+ <style = border: 大小 形式 顏色 1px solid black; width:200 px;heigh:200 px/>
 
 內層屬性與外層屬性重疊時，內層屬性會覆蓋掉外層
 
@@ -42,7 +42,7 @@ Block不管文字多大都是占用一格
 
 Display 可以改變表示方式
 
-<p style =”display :inline; ”>
+ <p style =”display :inline; ”>
 
 ## Opacity & border-radius
 
@@ -52,9 +52,9 @@ Border-radius 讓外框變得更圓弧
 
 ## 引入CSS檔案
 
-<link rel=”” href=”連結的檔案”>(寫在head 裡面)
+ <link rel=”” href=”連結的檔案”>(寫在head 裡面)
 
-<rel>= relationship 代表關係
+ <rel>= relationship 代表關係
 
 ##  Class & Id
 
